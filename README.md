@@ -1,5 +1,9 @@
 # Application Bancaire Console
 
+## Overview
+
+CRUD for clients and multiple account types, deposits/withdrawals/transfers, and PDO-based database access.
+
 Application Bancaire Console is a command-line banking application developed in PHP. It allows users to manage clients, accounts, and transactions through a simple console interface.
 
 ## Features
